@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amoon VPN</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:#fffdf9;color:#27211b;line-height:2;text-align:center}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 18px;background:#fff;position:sticky;top:0;z-index:2;box-shadow:0 1px 12px #0000000d}
+.logo{font-size:1.35rem;white-space:nowrap}
+.logo i{font-family:"Snell Roundhand","Dancing Script",cursive;color:#a87f37;font-weight:700}
+.links{display:flex;gap:12px;align-items:center;font-size:.85rem}
+.btn{display:inline-block;background:linear-gradient(135deg,#c29b54,#956a2c);color:#fff;border-radius:99px;padding:11px 30px;font-weight:700;box-shadow:0 10px 24px #a87f3740}
+.links .btn{padding:5px 18px}
+section{padding:60px 16px;scroll-margin-top:60px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#e3c89a80,transparent 40%),linear-gradient(160deg,#fffaf2,#efdfc2)}
+.hero::before{content:"∞";position:absolute;left:4%;top:12%;font-size:13rem;line-height:1;color:#a87f3714}
+.hero>*{position:relative}
+small{display:block;color:#a87f37;font-weight:700;letter-spacing:3px;font-size:.75rem;margin-bottom:12px;direction:ltr}
+h1{font-size:1.9rem;font-weight:800}
+h1 em{font-style:normal;color:#a87f37}
+h2{font-size:1.7rem;font-weight:800}
+.sub{color:#776d62;max-width:520px;margin:14px auto 26px}
+.services{background:#f4ebdf}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:620px;margin:auto}
+.card{background:#fffcf7;border:1px solid #ecdfc8;border-radius:18px;padding:22px 10px;box-shadow:0 10px 24px #a87f3714}
+.card span{font-size:2rem;color:#a87f37}
+.card h3{font-size:.95rem;margin:10px 0 4px}
+.card p{font-size:.75rem;color:#776d62}
+.plans{background:linear-gradient(160deg,#e9d8bb,#f8f0e3)}
+footer{background:#25201b;border-top:3px solid #a87f37;padding:40px 16px;color:#d8cfc2}
+footer .logo{color:#d5ad66}
+footer .logo i{color:#d5ad66}
+footer a{color:#d5ad66;display:block}
+</style>
+</head>
+<body>
+<nav dir="ltr"><div class="links" dir="rtl"><a href="#services">خدمات ما</a><a href="#plans">تعرفه‌ها</a><a class="btn" href="https://t.me/AmoonVpn_Bot">ورود به ربات</a></div><span class="logo" dir="ltr"><i>Am∞n</i> <b>VPN</b></span></nav>
+<section class="hero"><small>WELCOME TO AMOON</small><h1>فراتر از یک <em>وی‌پی‌ان</em></h1><p class="sub">تجربه‌ای متفاوت از دنیای خدمات دیجیتال، با کیفیت و پشتیبانی ویژه.</p><a class="btn" href="#services">مشاهده خدمات</a></section>
+<section class="services" id="services"><small>OUR SERVICES</small><h2>خدمات ویژه ما</h2><p class="sub">همه‌چیز در یک مجموعه</p><div class="grid"><div class="card"><span>◈</span><h3>VPN پرسرعت</h3><p>سرویس‌های اتصال با پلن‌های مختلف</p></div><div class="card"><span>✦</span><h3>Telegram Premium</h3><p>خدمات ویژه تلگرام</p></div><div class="card"><span>★</span><h3>Telegram Stars</h3><p>خدمات مربوط به استارز تلگرام</p></div><div class="card"><span>◇</span><h3>Telegram NFTs</h3><p>خدمات و آیتم‌های دیجیتال تلگرام</p></div><div class="card"><span>✧</span><h3>AI Premium</h3><p>ابزارها و سرویس‌های هوش مصنوعی</p></div><div class="card"><span>∞</span><h3>خدمات مجازی</h3><p>مجموعه‌ای از خدمات دیجیتال متنوع</p></div></div></section>
+<section class="plans" id="plans">
+<style>.panel{max-width:520px;margin:14px auto 0}.panel summary{display:block;list-style:none;cursor:pointer}.panel summary::-webkit-details-marker{display:none}.panel a{display:flex;justify-content:space-between;gap:10px;text-align:right;background:#fffcf7;border:1px solid #ecdfc8;border-radius:14px;padding:10px 16px;margin-top:10px}.panel a b{color:#956a2c;white-space:nowrap}.panel p{font-size:.85rem;margin-top:10px}</style>
+<small>OUR PLANS</small><h2>تعرفه‌های ما</h2><p class="sub">برای خرید روی پلن بزنید.</p>
+<div id="list"></div>
+<script>
+const bot='https://t.me/AmoonVpn_Bot', f=n=>n.toLocaleString('fa-IR');
+const T=n=>f(n)+' تومان';
+const each=(list,unit,price)=>list.map(n=>[f(n)+' '+unit,T(n*price)]);
+const panels=[
+['VPN حجمی ◈','هر گیگ ۴٬۰۰۰ تومان، زمان نامحدود',each([10,20,30,50,70,100,150,200],'گیگ',4000)],
+['حجم بالا 👑','',[['۳۰۰ گیگ، ۳ ماهه',T(500000)],['۴۰۰ گیگ، ۴ ماهه',T(600000)],['۵۰۰ گیگ، ۵ ماهه',T(670000)],['۶۰۰ گیگ، ۶ ماهه',T(750000)],['۷۰۰ گیگ، ۷ ماهه',T(800000)],['۱ ترابایت، ۱ ساله',T(999000)]]],
+['کانفیگ تانل VIP 👑','تضمینی پرسرعت بدون قطعی<br>🔫 مولتی لوکیشن، آیپی‌های اختصاصی<br>📍 آیپی ثابت مناسب تمامی استفاده‌ها<br>👤 بدون محدودیت کاربر و تعداد اتصال<br>👤 گارانتی سرویس',[['۲۰ گیگ، یک ماهه',T(220000)],['۳۰ گیگ، یک ماهه',T(280000)],['۵۰ گیگ، یک ماهه',T(450000)]]],
+['پلن‌های رندوم 🔹','',[['۳۵ گیگ، ۱۷ روزه',T(89000)],['۷۵ گیگ، ۳۱ روزه',T(220000)],['نامحدود یک ماهه (خرید اول)',T(189000)]]],
+['استارز ★','',each([50,100,250,500,1000,2500,5000,10000],'استارز',5124)],
+['گیفت استارزی 🎁','',[['گیفت ۱۵ استارزی',T(96000)],['گیفت ۲۵ استارزی',T(138000)],['گیفت ۵۰ استارزی',T(277000)],['گیفت ۱۰۰ استارزی',T(511000)]]],
+['تلگرام پریمیوم ✦','',[['۳ ماهه',T(4100000)],['۶ ماهه',T(5879000)],['۱۲ ماهه',T(9872000)]]],
+['تلگرام NFT ◇','لینک NFT را کپی کنید و به آیدی <bdi>@iArmany</bdi> بفرستید.',[['ارسال لینک NFT','@iArmany','https://t.me/iArmany']]],
+['ممبر ∞','',each([100,200,500,1000,2000,5000,10000],'ممبر',930)],
+['ویو 👁','',each([300,600,900,1500,3000,5000,10000],'ویو',200)],
+['ری‌اکشن ❤️','',each([50,100,500,1000,2000,5000],'ری‌اکشن',200)]
+];
+document.getElementById('list').innerHTML=panels.map(([t,d,rows])=>
+`<details class="panel"><summary class="btn">${t}</summary>${d?`<p>${d}</p>`:''}${rows.map(([n,p,u])=>`<a href="${u||bot}"><span>${n}</span><b dir="auto">${p}</b></a>`).join('')}</details>`).join('');
+</script>
+</section>
+<section><h2>همراه شما در دنیای دیجیتال</h2><p class="sub">برای دریافت خدمات و پشتیبانی با ما در ارتباط باشید.</p><a class="btn" href="https://t.me/AmoonVpn_Bot">ورود به ربات Amoon</a></section>
+<footer><span class="logo" dir="ltr"><i>Am∞n</i> <b>VPN</b></span><p>فراتر از یک وی‌پی‌ان</p><a dir="ltr" href="https://t.me/AmoonVpn_Bot">@AmoonVpn_Bot</a><a dir="ltr" href="https://t.me/AmoonVpn">@AmoonVpn</a><p dir="ltr">© 2026 Amoon VPN. All rights reserved.</p></footer>
+<script>document.querySelectorAll('a[href^="https://t.me"]').forEach(a=>{a.target='_blank';a.rel='noopener'})</script>
+</body>
+</html>
